@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="elementalbending"
+version="1.0.0"
+displayName="Elemental Bending"
+description='''
+Domina el aire, la tierra, el fuego y el agua. Rueda de elementos, 5 habilidades por elemento y animaciones del personaje.
+'''
+
+[[dependencies.elementalbending]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.elementalbending]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
